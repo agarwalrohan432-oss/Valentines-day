@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <style>
+        body {
+            /* Set the background image with roses and hearts */
+            background-image: url('https://example.com/roses-hearts-background.jpg'); /* Replace with your image URL */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            margin: 0;
+        }
+        h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #fff;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Text shadow for better visibility */
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #e74c3c; /* Red button */
+            color: white;
+            margin: 10px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #c0392b; /* Darker red when hovered */
+        }
+        .no-btn {
+            background-color: #777;
+            color: #fff;
+            cursor: not-allowed;
+            opacity: 0.6; /* Dimmed look for the non-clickable "No" button */
+        }
+        .no-btn:hover {
+            background-color: #777; /* No change on hover for the disabled button */
+        }
+    </style>
+</head>
+<body>
+    <h1>Will you be my Valentine?</h1>
+    <button onclick="window.location.href='https://your-thank-you-page.com';">Yes</button>
+    <button class="no-btn" disabled>No</button>
+</body>
+</html>
